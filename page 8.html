@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Contactez-moi</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+  <nav>
+    <ul>
+      <li><a href="index.html">Accueil</a></li>
+      <li><a href="page 2.html">Types de Terrains</a></li>
+      <li><a href="page 3.html">Tournois du Grand Chelem</a></li>
+      <li><a href="page 4.html">Meilleurs Joueurs</a></li>
+      <li><a href="page 5.html">Règles du Tennis</a></li>
+      <li><a href="page 6.html">Histoire du Tennis</a></li>
+      <li><a href="page 7.html">Techniques du Tennis</a></li>
+      <li><a href="page 8.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  <h1 class="page-header">Contactez-moi</h1>
+
+  <div class="grid-container">
+    <div class="card">
+      <h3>Formulaire de Contact</h3>
+      <p>Envoyez-moi un message pour poser des questions ou partager vos retours !</p>
+
+      <form action="https://formspree.io/f/mwkjyowl" method="POST">
+        <label for="name">Nom :</label><br>
+        <input type="text" id="name" name="name" required placeholder="Entrez votre nom"><br><br>
+
+        <label for="email">Email :</label><br>
+        <input type="email" id="email" name="email" required placeholder="Entrez votre email"><br><br>
+
+        <label for="message">Votre message :</label><br>
+        <textarea id="message" name="message" required placeholder="Écrivez votre message ici" rows="4" cols="50"></textarea><br><br>
+
+        <input type="submit" value="Envoyer le message">
+      </form>
+    </div>
+  </div>
+
+  <footer>
+    <p>© 2025 MonSiteTennis | Tous droits réservés</p>
+  </footer>
+
+</body>
+</html>

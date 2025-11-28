@@ -1,0 +1,202 @@
+
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f5f5f5;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+
+
+.hero {
+  position: relative;
+  background-size: 100%;
+  background-position: center;
+  height: 120px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  text-align: center;
+  transition: background-size 0.5s ease-in-out; /* Transition fluide */
+}
+
+.hero:hover {
+  background-size: 110%;   /* Effet zoom */
+}
+
+.hero-overlay {
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: rgba(0, 0, 0, 0.4);
+  z-index: 1;
+}
+
+.hero h1, .hero p {
+  z-index: 2;
+  margin: 0;
+}
+
+
+
+nav {
+  background-color: #222;
+  padding: 12px 0;
+}
+
+nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+nav ul li {
+  margin: 0 12px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: white;
+  font-size: 17px;
+  padding: 8px 12px;
+  border-radius: 6px;
+  transition: 0.3s;
+}
+
+nav ul li a:hover {
+  background-color: #3498db;
+}
+
+
+
+.page-header {
+  text-align: center;
+  margin-top: 40px;
+  margin-bottom: 40px;
+  font-size: 30px;
+  font-weight: bold;
+}
+
+
+/*               GRID              */
+
+
+.grid-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 30px;
+  padding: 20px 40px;
+}
+
+
+
+.card {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0px 4px 15px rgba(0,0,0,0.12);
+  transition: transform 0.25s, box-shadow 0.25s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0px 8px 20px rgba(0,0,0,0.18);
+}
+
+
+
+.card-img {
+  width: 100%;              
+  max-width: 400px;         
+  height: 233px;            
+  object-fit: cover;        
+  display: block;
+  margin: 15px auto 0;
+  border-radius: 10px;
+  box-shadow: 0px 4px 12px rgba(0,0,0,0.15);
+}
+
+
+
+.contact-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;  
+  align-items: center;      
+  min-height: 380px;
+  text-align: center;
+}
+
+.contact-card form {
+  display: flex;
+  flex-direction: column;
+  width: 80%;
+  max-width: 350px;
+  gap: 12px;
+}
+
+.contact-card input,
+.contact-card textarea {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 7px;
+}
+
+.contact-card button {
+  padding: 12px;
+  background-color: #3498db;
+  color: white;
+  border: none;
+  border-radius: 7px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.contact-card button:hover {
+  background-color: #1f6ea5;
+}
+
+
+
+footer {
+  margin-top: auto;
+  background-color: #222;
+  color: white;
+  text-align: center;
+  padding: 18px;
+}
+
+
+/*            RESPONSIVE           */
+
+
+@media (max-width: 768px) {
+
+  .hero {
+    height: 100px;
+  }
+
+  .hero h1 {
+    font-size: 1.3rem;
+  }
+
+  .card-img {
+    width: 100%;
+    height: auto;
+  }
+
+  nav ul {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  nav ul li {
+    margin: 5px 0;
+  }
+}
